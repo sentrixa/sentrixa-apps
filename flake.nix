@@ -39,6 +39,7 @@
     {
       packages.${system} = securityToolkit // {
         stratavault = pkgs.callPackage ./pkgs/stratavault { };
+        blackout-bastion = pkgs.callPackage ./pkgs/blackout-bastion { };
         default = self.packages.${system}.stratavault;
       };
     };

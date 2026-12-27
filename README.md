@@ -6,6 +6,7 @@ per-user with plain Nix:
 
 ```sh
 nix profile install github:sentrixa/sentrixa-apps#stratavault
+nix profile install github:sentrixa/sentrixa-apps#blackout-bastion
 ```
 
 Each app here is built from its already-public release artifact (the same
